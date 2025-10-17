@@ -1,0 +1,33 @@
+{
+  "name": "de-skills-marketplace",
+  "owner": {
+    "name": "Alexander Haugerud",
+    "email": ""
+  },
+  "metadata": {
+    "description": "Curated Claude Code plugins: skills, workflows, and productivity tools for data engineering workflows",
+    "version": "0.0.1"
+  },
+  "plugins": [
+    {
+      "name": "de-skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/duggurd/claude-de-skills.git"
+      },
+      "description": "Data Engineering skills for claude code, covering multiple systems like DBT and MS Fabric",
+      "version": "0.0.1",
+      "keywords": [
+        "skills",
+        "tdd",
+        "debugging",
+        "collaboration",
+        "best-practices",
+        "workflows",
+        "dbt",
+        "data engineering"
+      ],
+      "strict": true
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "de-skills",
+  "description": "Data Engineering skills for claude code, covering multiple systems like DBT and MS Fabric",
+  "version": "0.0.1",
+  "author": {
+    "name": "Alexander Haugerud",
+    "email": ""
+  },
+  "homepage": "https://github.com/duggurd/claude-de-skills",
+  "repository": "https://github.com/duggurd/claude-de-skills",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "tdd",
+    "debugging",
+    "collaboration",
+    "best-practices",
+    "workflows",
+    "dbt",
+    "data engineering"
+  ]
+}
