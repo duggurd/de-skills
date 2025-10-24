@@ -11,6 +11,8 @@ When a dbt model transforms or derives a column (e.g., joining with a lookup tab
 
 **Core principle:** Source column and transformed column differ only when transformation succeeds. Start by examining the model to understand the transformation, then query strategically to validate.
 
+**REQUIRED PREREQUISITE:** Use searching-database-schema to locate the table and schema before running these validation queries.
+
 ## When to Use
 
 **Symptoms that signal this skill applies:**
